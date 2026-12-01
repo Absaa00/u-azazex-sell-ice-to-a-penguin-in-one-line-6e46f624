@@ -1,0 +1,8 @@
+# make.fun penguin one-liner entry
+__pycache__/
+*.pyc
+*.pyo
+/output/
+bundle.tar.gz
+*.tar.gz
+.DS_Store
